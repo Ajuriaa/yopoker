@@ -2,6 +2,12 @@
 
 Poker local para la noche con los cuates. La mesa se ve en la TV, cada jugador ve **solo sus cartas** en su cel, y el dealer controla todo desde el suyo. No necesita internet, solo el WiFi de la casa.
 
+![La mesa en la TV](docs/yopoker-tv.png)
+
+| Tu cel (solo tus cartas) | El cel del dealer |
+|---|---|
+| <img src="docs/yopoker-player.png" width="260"> | <img src="docs/yopoker-dealer.png" width="260"> |
+
 ## Arrancar
 
 ```bash
